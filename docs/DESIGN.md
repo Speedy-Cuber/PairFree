@@ -39,7 +39,7 @@ These came from the owner and are not up for trade.
 - The protocol code sits in its own module with no Android dependencies, so iOS can
   reuse it through Kotlin Multiplatform or reimplement it against
   `data/soundpeats/test_vectors.json`.
-- Permissions: `BLUETOOTH_CONNECT`. Add `POST_NOTIFICATIONS`, and what the companion
+- Permissions: `BLUETOOTH_CONNECT`, and the old `BLUETOOTH` (a normal permission, no prompt; an MIUI phone on Android 12 refused the serial channel without it, issue #469). Add `POST_NOTIFICATIONS`, and what the companion
   device setup and the background connection need, when the notification ships. And for JBL
   alone, `BLUETOOTH_SCAN` with `neverForLocation` (owner, 2026-10-15): most JBL models take
   their settings over Bluetooth LE, and when their LE side does not answer on the paired
@@ -243,6 +243,7 @@ change both (`BandEq.eqTuning`, `eqTunedFrames`; `protocol/EqTuning.kt`):
 | 1MORE | models with a custom curve | 0.1 to 10 | the earbuds report where their bands are |
 | JBL | the A2, protocol 4, Realtek and Airoha writes | 0.1 to 10; whole numbers from 1 on the plain A2 write | the earbuds report their bands; JBL's calibration is worked out from the moved curve |
 | Baseus | the filter-row models and the Bowie MH1 | 0.1 to 10 | |
+| TOZO | the products with the senior equalizer (unified protocol, not Airoha chips) | none: the frequency only, over the app's 91-value grid from 20 Hz to 12.8 kHz | the app has no Q control for this curve, so the Q byte the earbuds report goes back as it came (`EqTuning.qFixed`) |
 | Skullcandy | the Airoha models | 0.1 to 10 | the curve is read back with its bands |
 | Skullcandy | the BES models | 0.1 to 5.4 (Q is one byte) | defaults are the app's five bands at Q 0.91 |
 | Skullcandy | Bragi's parametric equalizer, where it has five bands | 0.1 to 10 | the same defaults |
