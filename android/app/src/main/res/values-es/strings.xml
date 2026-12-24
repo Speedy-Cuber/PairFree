@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Latin American Spanish: PairFree's text, translated. Only translated entries are here; an entry
+  left out shows in English (docs/TRANSLATING.md). Keep the names and the placeholders. Edited with
+  TranslAIt; the English file is the source of truth.
+-->
+<resources>
+    <string name="app_language">Idioma: %1$s</string>
+    <string name="app_language_title">Idioma</string>
+    <string name="app_language_system">Igual que el celular</string>
+
+    <string name="app_look">Estilo: %1$s</string>
+    <string name="app_look_title">Estilo</string>
+
+    <string name="look_studio">Estudio</string>
+    <string name="look_studio_light">Estudio claro</string>
+
+    <string name="sound_link_title">Este celular no reproduce el sonido por estos audífonos</string>
+    <string name="sound_link_connected">Están conectados, pero Android está enviando el sonido a otro dispositivo.</string>
+    <string name="sound_link_none">PairFree puede acceder a sus ajustes, pero Android no los ha conectado para el sonido. Eso pasa cuando otro dispositivo los está usando.</string>
+    <string name="sound_link_use">Usar para el sonido de este celular</string>
+    <string name="sound_link_asked">Se le pidió a Android que cambiara. Si nada cambia en unos segundos, elígelos en los ajustes de Bluetooth.</string>
+    <string name="sound_link_refused">Android no aceptó la solicitud en este celular. Elígelos en los ajustes de Bluetooth.</string>
+
+    <string name="permission_title">Acceso a Bluetooth</string>
+    <string name="permission_body">PairFree se comunica con tus audífonos por Bluetooth, y Android te pide que lo permitas. Después puede pedirte dos cosas más, ambas opcionales y solo para su notificación de estado: mostrar notificaciones y vincular PairFree con tus audífonos para que la notificación aparezca cuando se conecten.</string>
+    <string name="permission_allow">Permitir acceso a Bluetooth</string>
+    <string name="permission_denied">Sin acceso a Bluetooth, PairFree no puede llegar a tus audífonos.</string>
+    <string name="permission_settings">Abrir ajustes de la app</string>
+
+    <string name="connect_title">Conecta tus audífonos</string>
+    <string name="connect_hint">Elige tus audífonos. Cierra antes la app oficial (PeatsAudio, Soundcore): solo una app puede controlarlos.</string>
+    <string name="connect">Conectar</string>
+    <string name="connecting">Conectando…</string>
+
+    <string name="try_again">Reintentar</string>
+    <string name="desktop_settings">Ajustes</string>
+    <string name="desktop_close_title">Botón de cerrar</string>
+    <string name="desktop_close_tray">Minimizar a la bandeja</string>
+    <string name="desktop_close_exit">Cerrar la app</string>
+    <string name="desktop_minimize_title">Botón de minimizar</string>
+    <string name="desktop_minimize_tray">A la bandeja</string>
+    <string name="desktop_minimize_taskbar">A la barra de tareas</string>
+    <string name="desktop_start_minimized">Iniciar minimizado</string>
+    <string name="desktop_on_off">%1$s: %2$s</string>
+    <string name="desktop_settings_file">Archivo de configuración: %1$s</string>
+    <string name="desktop_close_question">¿Qué debe hacer el botón de cerrar? \"Sí\" minimiza PairFree a la bandeja, donde sigue funcionando; \"No\" cierra la app. Puedes cambiarlo en las configuraciones.</string>
+    <string name="desktop_tray_open">Abrir PairFree</string>
+    <string name="desktop_tray_exit">Salir</string>
+    <string name="desktop_tray_disconnect">Desconectar</string>
+    <string name="desktop_tray_noise">Control de ruido</string>
+    <string name="desktop_tray_sound">Perfil de sonido</string>
+    <string name="desktop_test_no_volume">PairFree no puede ajustar el volumen de la computadora, que la prueba necesita. En Linux ocupa el mandato de pactl (PulseAudio o PipeWire) y uno de paplay, pw-play o aplay.</string>
+    <string name="desktop_fit_quiet">Antes de empezar, detén cualquier otro sonido que reproduzca en esta computadora (música, video, una llamada, etcetera): interferiría con la prueba.</string>
+    <string name="desktop_fit_sound_playing">Esta computadora está reproduciendo sonido. Dentenlo antes de empezar la prueba.</string>
+    <string name="desktop_update_title">Actualizaciones</string>
+    <string name="desktop_update_toggle">Buscar una versión más nueva al iniciar PairFree</string>
+    <string name="desktop_update_question_title">¿Buscar actualizaciones?</string>
+    <string name="desktop_update_question">PairFree puede buscar una versión mas nueva en GitHub al iniciar. Solo busca la página de versiones en GitHub y no envía nada sobre ti ni tus audífonos. Puedes cambiarlo en las configuraciones.</string>
+    <string name="desktop_update_yes">Buscar actualizaciones</string>
+    <string name="desktop_update_no">No buscar</string>
+    <string name="desktop_update_check_now">Buscar ahora</string>
+    <string name="desktop_update_checking">Comprobando…</string>
+    <string name="desktop_update_latest">PairFree está actualizado.</string>
+    <string name="desktop_update_available">La versión %1$s está disponible.</string>
+    <string name="desktop_update_install">Instalar y reiniciar</string>
+    <string name="desktop_update_installing">Descargando y comprobando la nueva versión…</string>
+    <string name="desktop_update_failed">No se pudo buscar ni instalar una actualización: %1$s</string>
+    <string name="desktop_update_open_page">Abrir la página de versiones</string>
+    <string name="desktop_update_no_key">Esta copia de PairFree no tiene clave para comprobar las descargas, así que no puede instalar una actualización por sí misma.</string>
+    <string name="desktop_update_sidebar">Actualización disponible</string>
+    <string name="no_paired">No hay audifonos compatibles vinculados. Vinculalos en las configuraciones de Bluetooth primero.</string>
+    <string name="bluetooth_off">Bluetooth está apagado.</string>
+    <string name="privacy_line">Sin cuenta. Sin internet. Nada sale de este celular.</string>
+</resources>
