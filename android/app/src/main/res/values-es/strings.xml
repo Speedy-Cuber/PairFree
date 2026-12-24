@@ -72,4 +72,6 @@
     <string name="no_paired">No hay audifonos compatibles vinculados. Vinculalos en las configuraciones de Bluetooth primero.</string>
     <string name="bluetooth_off">Bluetooth está apagado.</string>
     <string name="privacy_line">Sin cuenta. Sin internet. Nada sale de este celular.</string>
+    <string name="failed_could_not_open">No podía alcanzar el control de %1$s. Cierra %2$s si está abierto, verifica que  los audífonos están conectado para el audio y vuelve a intentarlo de nuevo.</string>
+    <string name="failed_could_not_open_airpods">No podía alcanzar el control de %1$s. Verifica que están conectado para el audio (en tus oidos o el estuche de carga está abierta) y inténtalo de nuevo.</string>
 </resources>
