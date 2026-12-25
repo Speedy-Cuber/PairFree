@@ -73,5 +73,64 @@
     <string name="bluetooth_off">Bluetooth está apagado.</string>
     <string name="privacy_line">Sin cuenta. Sin internet. Nada sale de este celular.</string>
     <string name="failed_could_not_open">No podía alcanzar el control de %1$s. Cierra %2$s si está abierto, verifica que  los audífonos están conectado para el audio y vuelve a intentarlo de nuevo.</string>
-    <string name="failed_could_not_open_airpods">No podía alcanzar el control de %1$s. Verifica que están conectado para el audio (en tus oidos o el estuche de carga está abierta) y inténtalo de nuevo.</string>
+    <string name="failed_could_not_open_airpods">No podía alcanzar el control de %1$s. Verifica que estén conectados para el audio (en tus oídos o el estuche de carga está abierto) e inténtalo de nuevo.</string>
+    <string name="failed_lost">La conexión con %1$s se perdió.</string>
+    <string name="failed_bluetooth_off">Bluetooth está apagado.</string>
+    <string name="failed_no_permission">PairFree no tiene acceso al Bluetooth.</string>
+    <string name="failed_needs_newer_android">Los configuraciones de %1$s necesitan Android 17 en este celular. Antes Android 17, Bluetooth de Android abre su canal solo en los Pixel con Android 16 QPR3 y en OnePlus, OPPO y realme con Android 16.</string>
+    <string name="failed_hidden_by_android">Esta versión de Android oculta a las apps el socket de Bluetooth que necesitan las conficuraciones de %1$s, incluso después de que PairFree le pidió a Android que se lo mostrara solo a PairFree (no se usa root). Envía el informe de conexión al proyecto para que pueda ver qué hace este celular.</string>
+    <string name="failed_not_found">PairFree no pudo encontrar %1$s por Bluetooth. Saca los audífonos del estuche, verifica que están conectado para audio, cierra la app oficial, y inténtalo de nuevo.</string>
+    <string name="failed_no_scan_permission">Para conectar %1$s, PairFree tiene que buscarlo por Bluetoothen las cercanías, lo cual require permiso para encontrar dispositivos cercanos. PairFree nunca lo ocupa para tu ubicación.</string>
+
+    <string name="connected">Conectado</string>
+    <string name="reconnecting">Reconectando…</string>
+    <string name="disconnected">Desconectado</string>
+    <string name="firmware">Firmware %1$s</string>
+    <string name="switch_earbuds">Cambiar</string>
+    <string name="reading">Leyendo los audífonos…</string>
+    <string name="waiting_pairing">Esperando que los audífonos terminen vincularse…</string>
+    <string name="battery">Batería</string>
+    <string name="left">Izquierdo</string>
+    <string name="right">Derecho</string>
+    <string name="case_label">Estuche de carga</string>
+    <string name="headphones">Audifonos</string>
+    <string name="speaker">Parlante</string>
+    <plurals name="battery_bars">
+        <item quantity="one">%1$d de %2$d barra</item>
+        <item quantity="other">%1$d de %2$d barras</item>
+    </plurals>
+
+    <string name="tab_home">Inicio</string>
+    <string name="tab_sound">Sonido</string>
+    <string name="tab_controls">Controles</string>
+    <string name="tab_device">Dispositivo</string>
+
+    <string name="on">Activado</string>
+    <string name="off">Apagado</string>
+    <string name="cancel">Cancelar</string>
+    <string name="reset">Restablecer</string>
+    <string name="increase">Aumentar</string>
+    <string name="decrease">Disminuir</string>
+    <string name="code_unknown">Código %1$s</string>
+
+    <string name="noise_control">Control de ruido</string>
+    <string name="anc_off">Apagado</string>
+    <string name="anc_cancelling">Cancelando</string>
+    <string name="anc_transparency">Transparencia</string>
+    <string name="scene">Escena</string>
+    <string name="scene_adaptive">Adaptivo</string>
+    <string name="scene_indoor">Interior</string>
+    <string name="scene_outdoor">Exterior</string>
+    <string name="scene_traffic">Tráfico</string>
+    <string name="scene_wind">Viento</string>
+    <string name="scene_level">Nivel %1$d</string>
+    <string name="transparency_level">Nivel</string>
+    <string name="transparency_voice">Voz</string>
+    <string name="transparency_standard">Estándar</string>
+
+    <string name="quick_switches">Cambios rápidos</string>
+    <string name="game_mode">Modo juego</string>
+    <string name="two_devices">Dos dispositivos</string>
+    <string name="in_ear_detection">Detección en el oído</string>
+    <string name="needs_ldac_off">Desactiva LDAC para usar esto</string>
 </resources>
